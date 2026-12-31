@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Rydey",
+    "slug": "rydey",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "rydey",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#10b981"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.rydey.mobile"
+    },
+    "android": {
+      "package": "app.rydey.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#10b981"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
